@@ -11,6 +11,20 @@ A community package, not made or supported by Umbraco HQ. Requires Umbraco 17 (1
 
 ![The global Activity view under Users](https://raw.githubusercontent.com/PascalA94/Umbraco.Community.UserActivity/main/assets/screenshots/screenshot-01-global-view.png)
 
+## Screenshots
+
+![A user's Activity tab with one event open](https://raw.githubusercontent.com/PascalA94/Umbraco.Community.UserActivity/main/assets/screenshots/screenshot-02-user-tab.png)
+
+A user's Activity tab with one event open: what happened, when, and who did it.
+
+![The filters on the Activity view](https://raw.githubusercontent.com/PascalA94/Umbraco.Community.UserActivity/main/assets/screenshots/screenshot-03-filters.png)
+
+Filter by source, event type, item type, date range and search. The filters live in the URL.
+
+![Your own activity, filtered to documents](https://raw.githubusercontent.com/PascalA94/Umbraco.Community.UserActivity/main/assets/screenshots/screenshot-04-your-activity.png)
+
+Your own activity, opened from your profile and filtered to documents.
+
 ## Compatibility
 
 | Package version | Umbraco |

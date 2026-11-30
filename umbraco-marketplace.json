@@ -22,7 +22,7 @@
     },
     {
       "ImageUrl": "https://raw.githubusercontent.com/PascalA94/Umbraco.Community.UserActivity/main/assets/screenshots/screenshot-02-user-tab.png",
-      "Caption": "A user's Activity tab with an Automate run open: who started it, and the service account it ran as."
+      "Caption": "A user's Activity tab with one event open: what happened, when, and who did it."
     },
     {
       "ImageUrl": "https://raw.githubusercontent.com/PascalA94/Umbraco.Community.UserActivity/main/assets/screenshots/screenshot-03-filters.png",
@@ -30,7 +30,7 @@
     },
     {
       "ImageUrl": "https://raw.githubusercontent.com/PascalA94/Umbraco.Community.UserActivity/main/assets/screenshots/screenshot-04-your-activity.png",
-      "Caption": "Your own activity, opened from your profile."
+      "Caption": "Your own activity, opened from your profile and filtered to documents."
     },
     {
       "ImageUrl": "https://raw.githubusercontent.com/PascalA94/Umbraco.Community.UserActivity/main/assets/screenshots/screenshot-05-recorder.png",
