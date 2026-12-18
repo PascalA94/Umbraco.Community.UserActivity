@@ -14,7 +14,9 @@
     <!-- NUnit 3.14: the version Umbraco.Cms.Tests is built against; NUnit 4 is not binary compatible with it. -->
     <!-- UmbracoTestVersion: the floor by default (Directory.Build.props); the CI latest leg overrides it (P1). -->
     <PackageReference Include="Umbraco.Cms.Tests.Integration" Version="$(UmbracoTestVersion)" />
-    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.11.0" />
+    <!-- Umbraco.Cms.Tests.Integration 19.0.0 needs Test.Sdk 18.11.1 or later (NU1605); 17 and 18 keep 18.11.0 so their lock files do not move. -->
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.11.0" Condition="'$(UmbracoMajor)' != '19'" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.11.1" Condition="'$(UmbracoMajor)' == '19'" />
     <PackageReference Include="NUnit" Version="3.14.0" />
     <PackageReference Include="NUnit3TestAdapter" Version="4.6.0" />
   </ItemGroup>

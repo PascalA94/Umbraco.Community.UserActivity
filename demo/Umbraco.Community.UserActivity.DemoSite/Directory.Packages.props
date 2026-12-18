@@ -2,6 +2,7 @@
   <PropertyGroup>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     <CentralPackageFloatingVersionsEnabled>true</CentralPackageFloatingVersionsEnabled>
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
     <!--
       Default must match UmbracoAppLocalIcuVersion in Umbraco.Community.UserActivity.DemoSite.csproj. Defined here too because this file
       is imported before the main project's own PropertyGroup runs, so under CPM the PackageVersion below needs
@@ -13,5 +14,8 @@
     <PackageVersion Include="Umbraco.Cms" Version="$(UmbracoDemoVersion)" />
     <PackageVersion Include="Umbraco.Cms.DevelopmentMode.Backoffice" Version="$(UmbracoDemoVersion)" />
     <PackageVersion Include="Microsoft.ICU.ICU4C.Runtime" Version="$(UmbracoAppLocalIcuVersion)" />
+    <!-- Transitive pins: see Directory.Build.targets at the repository root. -->
+    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="$(PatchedDotnetVersion)" />
+    <PackageVersion Include="Microsoft.Extensions.Identity.Core" Version="$(PatchedDotnetVersion)" />
   </ItemGroup>
 </Project>

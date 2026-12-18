@@ -33,7 +33,7 @@
     <PackageReference Include="uSync.History" Version="$(USyncRuntimeVersion)" />
   </ItemGroup>
 
-  <!-- Workflow.Core 19.0.0-rc1 has a module initializer that loads CsvHelper 34, and a bare DLL reference does not bring it.
+  <!-- Workflow.Core 19.0.0 has a module initializer that loads CsvHelper 34, and a bare DLL reference does not bring it.
        Without it every WorkflowHandlerTests case throws TypeInitializationException. -->
   <ItemGroup Condition="'$(UmbracoMajor)' == '19'">
     <PackageReference Include="CsvHelper" Version="34.0.0" />
