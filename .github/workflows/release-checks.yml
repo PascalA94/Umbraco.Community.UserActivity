@@ -75,8 +75,6 @@ jobs:
   e2e:
     name: e2e (${{ matrix.line }} ${{ matrix.leg }})
     runs-on: ubuntu-latest
-    # 19 e2e becomes required at stable (D3/S12): until then a 19 failure is reported in the run summary, not by the run status.
-    continue-on-error: ${{ matrix.line == '19' }}
     strategy:
       fail-fast: false
       matrix:
@@ -188,12 +186,3 @@ jobs:
             tests/e2e/playwright-report
             tests/e2e/test-results
             demo.log
-
-      # continue-on-error hides a 19 failure from the run status, so say it here; copy it into the release notes.
-      - name: Report a 19 e2e failure
-        if: (failure() || cancelled()) && matrix.line == '19'
-        env:
-          LEG: ${{ matrix.leg }}
-          STATUS: ${{ job.status }}
-        run: |
-          echo "19 e2e did not pass ($LEG leg, $STATUS) - see the Playwright report artifact for the failing test names" >> "$GITHUB_STEP_SUMMARY"

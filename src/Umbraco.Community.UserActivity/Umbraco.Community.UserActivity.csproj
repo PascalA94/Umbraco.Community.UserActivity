@@ -19,7 +19,7 @@
     <VersionSuffix>$(PackageVersionSuffix)</VersionSuffix>
     <Authors>Pascal Meyer</Authors>
     <Description>A per-user Activity tab and a global Activity view under Users, reading Umbraco's audit logs and other packages' history.</Description>
-    <Description Condition="'$(UmbracoMajor)' == '19'">A per-user Activity tab and a global Activity view under Users, reading Umbraco's audit logs and other packages' history. Built against Umbraco 19.0.0-rc1, not yet verified on 19 stable.</Description>
+    <Description Condition="'$(UmbracoMajor)' == '19'">A per-user Activity tab and a global Activity view under Users, reading Umbraco's audit logs and other packages' history.</Description>
     <Copyright>Copyright © Pascal Meyer</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
@@ -28,8 +28,6 @@
     <RepositoryUrl>https://github.com/PascalA94/Umbraco.Community.UserActivity</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageTags>umbraco;umbraco-marketplace;umbracopackage;audit;activity;users;security;gdpr;backoffice</PackageTags>
-    <!-- RCs carry no Marketplace tag; remove this line at 19 stable. -->
-    <PackageTags Condition="'$(UmbracoMajor)' == '19'">$(PackageTags.Replace('umbraco-marketplace;', ''))</PackageTags>
     <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
     <!-- NU5104 (stable package, prerelease dependency) comes from the deliberate -alpha upper bound of UmbracoRange in
          Directory.Build.props, which keeps the next major's prereleases out. The lower bound is a stable floor, so

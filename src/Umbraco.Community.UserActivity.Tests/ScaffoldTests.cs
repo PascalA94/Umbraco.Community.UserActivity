@@ -10,7 +10,7 @@ public class ScaffoldTests
 #if UMBRACO_19
     // First, because UMBRACO_18 is also defined on 19.
     private const int ExpectedMajor = 19;
-    private const string ExpectedRange = "[19.0.0-rc1, 20.0.0-alpha)";
+    private const string ExpectedRange = "[19.0.0, 20.0.0-alpha)";
 #elif UMBRACO_17
     private const int ExpectedMajor = 17;
     private const string ExpectedRange = "[17.8.2, 18.0.0-alpha)";

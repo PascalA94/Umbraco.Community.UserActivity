@@ -21,20 +21,23 @@
     <UmbracoFloor>17.8.2</UmbracoFloor>
     <UmbracoNextMajor>18.0.0</UmbracoNextMajor>
     <DefineConstants>$(DefineConstants);UMBRACO_17</DefineConstants>
+    <PatchedDotnetVersion>10.0.16</PatchedDotnetVersion>
   </PropertyGroup>
   <PropertyGroup Condition="'$(UmbracoMajor)' == '18'">
     <UmbracoFloor>18.3.2</UmbracoFloor>
     <UmbracoNextMajor>19.0.0</UmbracoNextMajor>
     <DefineConstants>$(DefineConstants);UMBRACO_18</DefineConstants>
+    <PatchedDotnetVersion>10.0.16</PatchedDotnetVersion>
   </PropertyGroup>
   <!--
     19 defines UMBRACO_18 as well so every existing #if UMBRACO_18 branch keeps working; test any 19-only code with
     UMBRACO_19 first, because UMBRACO_18 is also true on 19.
   -->
   <PropertyGroup Condition="'$(UmbracoMajor)' == '19'">
-    <UmbracoFloor>19.0.0-rc1</UmbracoFloor>
+    <UmbracoFloor>19.0.0</UmbracoFloor>
     <UmbracoNextMajor>20.0.0</UmbracoNextMajor>
     <DefineConstants>$(DefineConstants);UMBRACO_19;UMBRACO_18</DefineConstants>
+    <PatchedDotnetVersion>11.0.1</PatchedDotnetVersion>
     <LineTfm>net11.0</LineTfm>
   </PropertyGroup>
   <PropertyGroup Condition="'$(UmbracoMajor)' != '19'">
@@ -75,12 +78,12 @@
   </PropertyGroup>
   <!-- 19: CSP Manager, Skybrud Redirects and UrlTracker have no 19 release yet, so they are empty and their handlers are compiled out (#if !UMBRACO_19). -->
   <PropertyGroup Condition="'$(UmbracoMajor)' == '19'">
-    <AICompileVersion>19.0.0-rc.1</AICompileVersion>
-    <USyncCompileVersion>19.0.0-rc1</USyncCompileVersion>
+    <AICompileVersion>19.0.0</AICompileVersion>
+    <USyncCompileVersion>19.0.0</USyncCompileVersion>
     <ArchivedUsersCompileVersion></ArchivedUsersCompileVersion>
     <FormsAuditTrailCompileVersion></FormsAuditTrailCompileVersion>
     <CspManagerCompileVersion></CspManagerCompileVersion>
-    <WorkflowCompileVersion>19.0.0-rc1</WorkflowCompileVersion>
+    <WorkflowCompileVersion>19.0.0</WorkflowCompileVersion>
     <SkybrudRedirectsCompileVersion></SkybrudRedirectsCompileVersion>
     <UrlTrackerCompileVersion></UrlTrackerCompileVersion>
   </PropertyGroup>
